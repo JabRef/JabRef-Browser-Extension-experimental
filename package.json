@@ -61,5 +61,5 @@
     "wxt": "0.21.5",
     "wxt-module-safari-xcode": "0.2.2"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }
